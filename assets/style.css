@@ -79,6 +79,23 @@ h2 { font-size: 26px; margin: 32px 0 8px; }
   transform: rotate(-2deg);
 }
 
+.counts { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.counts li {
+  background: #fff;
+  border: 2.5px solid var(--ink);
+  border-radius: 16px;
+  padding: 10px 14px;
+  box-shadow: 0 4px 0 var(--ink);
+}
+.counts strong {
+  display: block;
+  font-family: 'Barlow Display', sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 30px;
+  line-height: 1.1;
+}
+
 .small { color: var(--muted); font-size: 14px; }
 
 footer {
